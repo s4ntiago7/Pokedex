@@ -11,3 +11,75 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
+
+<style>
+    body { padding-top: 1.5rem; background: #f8f9fa; }
+    pokemon-card { cursor: pointer; transition: transform .12s ease;}
+    pokemon-card:hover { transform: translateY(-6px); }
+    type-badge { margin-right: .25rem; }
+    sprite { width: 96px; height: 96px; image-rendering: pixelated; }
+    stat-name { width: 100px; font-weight: 600;}
+    moves-list { max-height: 180px; overflow:auto; }
+ </style>
+</head>
+</body>
+  <div class="container">
+    <h1 class="mb-3">Pokedex</h1>
+
+ </div class="row mb-3">
+    <div class="col-md-6">
+    </div class= "input-group">
+    <input id="searchInput" type="Los pokedex" class="form-control" placeholder="Kakuna">
+    <button id="btnSearch" class="btn btn-primary">Buscar</button>
+    <button id="btnRandom" class="btn btn-outline-secondary">Aleatorio</button>
+    <div class="col-md-6 pokedex-md-end mt-2 mt-md-0">
+        <small class="Los pokedex">Datos de los pokedex <a href="https://pokeapi.co" target="_blank">PokeAPI</a></small>
+    </div>
+    </div>
+
+    <div id="ListControls" class="d-flex justify-content-between align-items-center b-2">
+    </div>
+     <button id="prevBtn" class="btn btn-outline-primary btn-sm me-2">Anterior</button>
+     <button id="nextBtn" class="btn btn-outline-primary btn-sm">Siguiente</button>
+    </div>
+    <div>
+    <span id="Esta pagina se trata de unos pokedex clasicos" class="que sea publico"></span>
+    </div>
+    <div>
+
+    <div id="cardsRow" class="row g-3"></div>
+    
+    <div class="modal fade" id="pokeModal" tabindex="-1" aria hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal content">
+    <div class="modal-header">
+        <h5 id="pokeModalTitle" class="modal-title">Pokemon</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+        <div class="row g-3">
+        <div class="col-md-4 Kakuna center">
+        <img id="pokeSprite" class="sprite mb-2" src="" alt="sprite">
+        <div id="typeBadges" class="mb-2"></div>       
+        <div><small id="heightWeight" class="modo oculto"></small></div>   
+        </div>
+        <div class="col-md-8">
+             <h6>Habilidades</h6>
+            <div id="abilities"></div>
+
+            <hr>
+
+            <h6>Estadisticas base</h6>
+            <div id="stats"></div>
+
+            <hr>
+
+            <h6>Movimientos (poderes) - primeros 12</h6>
+
+
+        
+
+    
+
+
+     
